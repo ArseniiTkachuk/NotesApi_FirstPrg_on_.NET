@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABE8B10-F757-4990-A20A-71A42E8590BE}|Notes.Persistence\\Notes.Persistence.csproj|c:\\users\\hewlett-packard\\onedrive\\desktop\\dotnet\\notes.backend\\notes.persistence\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABE8B10-F757-4990-A20A-71A42E8590BE}|Notes.Persistence\\Notes.Persistence.csproj|solutionrelative:notes.persistence\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABE8B10-F757-4990-A20A-71A42E8590BE}|Notes.Persistence\\Notes.Persistence.csproj|c:\\users\\hewlett-packard\\onedrive\\desktop\\dotnet\\notes.backend\\notes.persistence\\notes.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7ABE8B10-F757-4990-A20A-71A42E8590BE}|Notes.Persistence\\Notes.Persistence.csproj|solutionrelative:notes.persistence\\notes.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABE8B10-F757-4990-A20A-71A42E8590BE}|Notes.Persistence\\Notes.Persistence.csproj|c:\\users\\hewlett-packard\\onedrive\\desktop\\dotnet\\notes.backend\\notes.persistence\\notesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABE8B10-F757-4990-A20A-71A42E8590BE}|Notes.Persistence\\Notes.Persistence.csproj|solutionrelative:notes.persistence\\notesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ABE8B10-F757-4990-A20A-71A42E8590BE}|Notes.Persistence\\Notes.Persistence.csproj|c:\\users\\hewlett-packard\\onedrive\\desktop\\dotnet\\notes.backend\\notes.persistence\\entitytypeconfigurations\\noteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ABE8B10-F757-4990-A20A-71A42E8590BE}|Notes.Persistence\\Notes.Persistence.csproj|solutionrelative:notes.persistence\\entitytypeconfigurations\\noteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA5C7D43-BAF6-42FE-AF2A-017197E67769}|Notes.Domain\\Notes.Domain.csproj|c:\\users\\hewlett-packard\\onedrive\\desktop\\dotnet\\notes.backend\\notes.domain\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA5C7D43-BAF6-42FE-AF2A-017197E67769}|Notes.Domain\\Notes.Domain.csproj|solutionrelative:notes.domain\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECDB3BF-B044-4B04-8B2E-AE2D9F5A26CD}|Notes.Application\\Notes.Application.csproj|c:\\users\\hewlett-packard\\onedrive\\desktop\\dotnet\\notes.backend\\notes.application\\interfaces\\inotesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECDB3BF-B044-4B04-8B2E-AE2D9F5A26CD}|Notes.Application\\Notes.Application.csproj|solutionrelative:notes.application\\interfaces\\inotesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECDB3BF-B044-4B04-8B2E-AE2D9F5A26CD}|Notes.Application\\Notes.Application.csproj|c:\\users\\hewlett-packard\\onedrive\\desktop\\dotnet\\notes.backend\\notes.application\\notes.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4ECDB3BF-B044-4B04-8B2E-AE2D9F5A26CD}|Notes.Application\\Notes.Application.csproj|solutionrelative:notes.application\\notes.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Persistence\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Notes.Persistence\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Persistence\\DbInitializer.cs",
+              "RelativeToolTip": "Notes.Persistence\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T12:01:26.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotesDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Persistence\\NotesDbContext.cs",
+              "RelativeDocumentMoniker": "Notes.Persistence\\NotesDbContext.cs",
+              "ToolTip": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Persistence\\NotesDbContext.cs",
+              "RelativeToolTip": "Notes.Persistence\\NotesDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:53:43.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Notes.Application",
+              "DocumentMoniker": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Application\\Notes.Application.csproj",
+              "RelativeDocumentMoniker": "Notes.Application\\Notes.Application.csproj",
+              "ToolTip": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Application\\Notes.Application.csproj",
+              "RelativeToolTip": "Notes.Application\\Notes.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-15T11:46:14.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "INotesDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Application\\Interfaces\\INotesDbContext.cs",
+              "RelativeDocumentMoniker": "Notes.Application\\Interfaces\\INotesDbContext.cs",
+              "ToolTip": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Application\\Interfaces\\INotesDbContext.cs",
+              "RelativeToolTip": "Notes.Application\\Interfaces\\INotesDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:47:22.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NoteConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Persistence\\EntityTypeConfigurations\\NoteConfiguration.cs",
+              "RelativeDocumentMoniker": "Notes.Persistence\\EntityTypeConfigurations\\NoteConfiguration.cs",
+              "ToolTip": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Persistence\\EntityTypeConfigurations\\NoteConfiguration.cs",
+              "RelativeToolTip": "Notes.Persistence\\EntityTypeConfigurations\\NoteConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:34:37.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Notes.Persistence",
+              "DocumentMoniker": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Persistence\\Notes.Persistence.csproj",
+              "RelativeDocumentMoniker": "Notes.Persistence\\Notes.Persistence.csproj",
+              "ToolTip": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Persistence\\Notes.Persistence.csproj",
+              "RelativeToolTip": "Notes.Persistence\\Notes.Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-15T11:29:25.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Note.cs",
+              "DocumentMoniker": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Domain\\Note.cs",
+              "RelativeDocumentMoniker": "Notes.Domain\\Note.cs",
+              "ToolTip": "C:\\Users\\hewlett-packard\\OneDrive\\Desktop\\DotNet\\Notes.Backend\\Notes.Domain\\Note.cs",
+              "RelativeToolTip": "Notes.Domain\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:20:06.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

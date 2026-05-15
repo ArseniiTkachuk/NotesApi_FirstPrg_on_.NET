@@ -1,0 +1,11 @@
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\bin\Debug\net8.0\Notes.Domain.deps.json
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\bin\Debug\net8.0\Notes.Domain.dll
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\bin\Debug\net8.0\Notes.Domain.pdb
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\obj\Debug\net8.0\Notes.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\obj\Debug\net8.0\Notes.Domain.AssemblyInfoInputs.cache
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\obj\Debug\net8.0\Notes.Domain.AssemblyInfo.cs
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\obj\Debug\net8.0\Notes.Domain.csproj.CoreCompileInputs.cache
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\obj\Debug\net8.0\Notes.Domain.dll
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\obj\Debug\net8.0\refint\Notes.Domain.dll
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\obj\Debug\net8.0\Notes.Domain.pdb
+C:\Users\hewlett-packard\OneDrive\Desktop\DotNet\Notes.Backend\Notes.Domain\obj\Debug\net8.0\ref\Notes.Domain.dll
